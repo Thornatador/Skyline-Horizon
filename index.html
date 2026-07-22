@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skyline Horizon Assets</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #ffffff;
+            background:
+                radial-gradient(circle at top, #17233b 0%, #080d18 55%),
+                #080d18;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            max-width: 1100px;
+            margin: 0 auto 35px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: #d7a84a;
+        }
+
+        header p {
+            color: #aeb8ca;
+        }
+
+        .assets {
+            display: grid;
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .asset {
+            padding: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(215, 168, 74, 0.65);
+            border-radius: 20px;
+            background: rgba(16, 24, 39, 0.88);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        }
+
+        .asset h2 {
+            margin-top: 0;
+            color: #d7a84a;
+        }
+
+        .asset img {
+            display: block;
+            max-width: 100%;
+            max-height: 450px;
+            margin: 18px auto 0;
+            object-fit: contain;
+            border-radius: 14px;
+        }
+
+        .square-preview img {
+            width: 220px;
+            height: 220px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Skyline Horizon RP</h1>
+        <p>Discord- und txAdmin-Bilddateien</p>
+    </header>
+
+    <main class="assets">
+        <section class="asset">
+            <h2>txAdmin Status-Banner</h2>
+            <img
+                src="txadmin-banner.png"
+                alt="Skyline Horizon txAdmin Banner"
+            >
+        </section>
+
+        <section class="asset square-preview">
+            <h2>txAdmin Status-Logo</h2>
+            <img
+                src="txadmin-logo.png"
+                alt="Skyline Horizon txAdmin Logo"
+            >
+        </section>
+
+        <section class="asset square-preview">
+            <h2>Discord Bot-Avatar</h2>
+            <img
+                src="bot-avatar.png"
+                alt="Skyline Horizon Discord Bot Avatar"
+            >
+        </section>
+    </main>
+</body>
+</html>
